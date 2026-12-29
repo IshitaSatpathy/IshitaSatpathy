@@ -6,3 +6,4 @@
 - 🦋 Working as a java data engineer for a bank building data pipelines.
 - 🌏 Love everything -> flink and kafka.
 - 🍂 My new peeve is Forward Deployment Engineering
+- 🏠 Hyderabad
